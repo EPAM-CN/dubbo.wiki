@@ -1,12 +1,12 @@
 [**HOME**](Home) > **用户指南**
 
-### 快速启动
+### 快速启动　Quick Start
 
 Dubbo采用全Spring配置方式，透明化接入应用，对应用没有任何API侵入，只需用Spring加载Dubbo的配置即可，Dubbo基于Spring的Schema扩展进行加载。
-
 如果不想使用Spring配置，而希望通过API的方式进行调用（不推荐），请参见：[API配置](user-guide-configuration#api配置)
 
-#### 服务提供者
+
+#### 服务提供者 
 
 > 完整安装步骤，请参见：[示例提供者安装](admin-guide-install-manual#示例提供者安装)
 

@@ -1,14 +1,14 @@
 [**HOME**](Home) > **用户指南**
 
-### API参考手册
+### API参考手册 API Reference Manual
 
 Dubbo的常规功能，都保持零侵入，但有些功能不得不用API侵入才能实现。
-
+The conventional function of Dubbo maintains zero intrusion, but some functions have to be achieved with API intrusion. 
 Dubbo中除这里声明以外的接口或类，都是内部接口或扩展接口，普通用户请不要直接依赖，否则升级版本可能出现不兼容。
+The interfaces other than the claims in the Dubbo are internal interfaces or extended interfaces, a common user does not need direct dependence, and otherwise, the version of the upgrade can be incompatible.
+API汇总如下：API Summary as follow:
 
-API汇总如下：
-
-#### 配置API
+#### 配置API API Config 
 
 * com.alibaba.dubbo.config.ServiceConfig
 * com.alibaba.dubbo.config.ReferenceConfig
@@ -24,14 +24,14 @@ API汇总如下：
 
 > 参见：[API配置](user-guide-configuration#api配置)
 
-#### 注解API
+#### 注解API  API Annotations 
 
 * com.alibaba.dubbo.config.annotation.Service
 * com.alibaba.dubbo.config.annotation.Reference
 
 > 参见：[注解配置](user-guide-configuration#注解配置)
 
-#### 模型API
+#### 模型API 
 
 * com.alibaba.dubbo.common.URL
 * com.alibaba.dubbo.rpc.RpcException

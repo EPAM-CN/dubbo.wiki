@@ -3,14 +3,17 @@
 ### 快速启动　Quick Start
 
 Dubbo采用全Spring配置方式，透明化接入应用，对应用没有任何API侵入，只需用Spring加载Dubbo的配置即可，Dubbo基于Spring的Schema扩展进行加载。
+* The Dubbo employs a full-spring configuration, the transparent access application, without any API intrusion to the application, only the configuration of the dubbo is loaded with the spring, and the dubbo is loaded on the basis of the Spring schema extension 
 如果不想使用Spring配置，而希望通过API的方式进行调用（不推荐），请参见：[API配置](user-guide-configuration#api配置)
+* If the spring configuration is not desired, it is desirable to call through API config.Please refer to [API配置](user-guide-configuration#api配置)
 
 
-#### 服务提供者 
+#### 服务提供者 Service Provider
 
 > 完整安装步骤，请参见：[示例提供者安装](admin-guide-install-manual#示例提供者安装)
+* Installation steps,please refer to:[示例提供者安装](admin-guide-install-manual#示例提供者安装)
 
-##### 定义服务接口
+##### 定义服务接口　 Define the service interface:
 
 **DemoService.java**
 
@@ -23,9 +26,10 @@ public interface DemoService {
  
 }
 ```
-> 该接口需单独打包，在服务提供方和消费方共享
+> 该接口需单独打包，在服务提供方和消费方共享  This interface needs to be individually packaged,shared in the service provider and the consumer. 
+* 
 
-##### 在服务提供方实现接口
+##### 在服务提供方实现接口 Provide the service implementation
 
 **DemoServiceImpl.java**
 
@@ -43,9 +47,9 @@ public class DemoServiceImpl implements DemoService {
  
 }
 ```
-> 对服务消费方隐藏实现
+> 对服务消费方隐藏实现  Hidden implementation of service consumer. 
 
-##### 用 Spring 配置声明暴露服务
+##### 用 Spring 配置声明暴露服务  Exposing the services with Spring config statement
 
 **provider.xml**
 
@@ -74,7 +78,7 @@ public class DemoServiceImpl implements DemoService {
 </beans>
 ```
 
-##### 加载Spring配置
+##### 加载Spring配置  Loading the spring config
 
 **Provider.java**
 
@@ -91,11 +95,11 @@ public class Provider {
 }
 ```
 
-#### 服务消费者
+#### 服务消费者 Service Consumer
 
 > 完整安装步骤，请参见：[示例消费者安装](admin-guide-install-manual#示例消费者安装)
-
-##### 通过Spring配置引用远程服务
+* Installation steps,please refer to [示例消费者安装](admin-guide-install-manual#示例消费者安装)
+##### 通过Spring配置引用远程服务 Referencing the remote service through spring config
 
 **consumer.xml**
 
@@ -117,7 +121,7 @@ public class Provider {
 </beans>
 ```
 
-##### 加载Spring配置，并调用远程服务
+##### 加载Spring配置，并调用远程服务 Loading the spring config ,and calling the remote service.
 
 **Consumer.java**
 
@@ -139,4 +143,4 @@ public class Consumer {
  
 }
 ```
-> 也可以使用IoC注入
+> 也可以使用IoC注入 also can use IoC injection

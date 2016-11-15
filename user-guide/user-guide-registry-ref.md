@@ -371,13 +371,13 @@ The interior of the Alibaba does not adopt Redis as a registry, but rather uses 
     <dubbo:monitor address="dubbo://127.0.0.1:7070/com.alibaba.dubbo.monitor.MonitorService" />
     ```
     
-    或：
+    或：or 
     
     ```sh
     <dubbo:monitor address="127.0.0.1:7070" />
     ```
     
-    或：
+    或：or
     
     **dubbo.properties**
     

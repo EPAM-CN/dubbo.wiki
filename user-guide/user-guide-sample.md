@@ -3,7 +3,7 @@
 ### 示例 Examples
 
 想完整的运行起来，请参见：[快速启动](user-guide-quick-start)，这里只列出各种场景的配置方式。以下示例全部使用基于Spring的[Xml配置](user-guide-configuration#xml配置)作为参考，如果不想使用Spring，而希望通过API的方式进行调用，请参见：[API配置](user-guide-configuration#api配置)
-* Want to operate completely , please refer to: Start Quick (+), here only list the configuration way of the different kinds of scenarios. All the following examples use Xml Config (+) which is based on Spring as a reference, if you do not want to use Spring and want to call through the way of API instead, please refer to: Config API (+)
+* Want to operate completely , please refer to: [快速启动](user-guide-quick-start), here only list the configuration way of the different kinds of scenarios. All the following examples use[Xml配置](user-guide-configuration#xml配置) which is based on Spring as a reference, if you do not want to use Spring and want to call through the way of API instead, please refer to: [API配置](user-guide-configuration#api配置)
 
 * [启动时检查](#启动时检查)
 * [集群容错](#集群容错)

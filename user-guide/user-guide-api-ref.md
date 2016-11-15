@@ -24,25 +24,25 @@ API汇总如下：API Summary as follow:
 
 > 参见：[API配置](user-guide-configuration#api配置)
 
-#### 注解API  API Annotations 
+#### 注解API  Annotations API
 
 * com.alibaba.dubbo.config.annotation.Service
 * com.alibaba.dubbo.config.annotation.Reference
 
 > 参见：[注解配置](user-guide-configuration#注解配置)
 
-#### 模型API 
+#### 模型API  Model API
 
 * com.alibaba.dubbo.common.URL
 * com.alibaba.dubbo.rpc.RpcException
 
-### 上下文API
+### 上下文API  Context API
 
 * com.alibaba.dubbo.rpc.RpcContext
 
 > 参见：[上下文信息](user-guide-sample#上下文信息) & [对方地址]() & [隐式传参](user-guide-sample#隐式传参) & [异步调用](user-guide-sample#异步调用)
 
-#### 服务API
+#### 服务API Service API
 
 * com.alibaba.dubbo.rpc.service.GenericService
 * com.alibaba.dubbo.rpc.service.GenericException
